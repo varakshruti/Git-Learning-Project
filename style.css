@@ -10,3 +10,15 @@
 .button:hover {
   background-color: darkblue;
 }
+body{
+    background:#f5f5f5;
+    background-color: lightblue;
+
+}
+/* Friend styles update */
+.friend-card {
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+/* testing my changes */
